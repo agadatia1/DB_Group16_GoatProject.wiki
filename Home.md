@@ -2,7 +2,7 @@ Welcome to the project-group-16 wiki!
 
 The following is a link to our [proposal pitch video](https://youtu.be/oOHIjlGfGpM). It details our research problems, the data from the database, the value of the data, and the impact of the data in identifying sustainability problems.
 
-[Phase IIb: Project Proposal and Specifications (https://github.com/agadatia1/DB_Group16_GoatProject/blob/main/docs/CSC315_Project_Proposal.pdf) is a link to CSC315_Project_Paper.pdf that contains the following: 
+[Phase IIb: Project Proposal and Specifications](https://github.com/agadatia1/DB_Group16_GoatProject/blob/main/docs/CSC315_Project_Proposal.pdf) is a link to CSC315_Project_Paper.pdf that contains the following: 
 - Data to be gathered
 - Research topics
 - Sustainable problems
